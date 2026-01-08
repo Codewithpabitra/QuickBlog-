@@ -2,7 +2,9 @@ import React, { useEffect, useState } from 'react'
 import { useParams } from 'react-router-dom'
 import { assets, blog_data, comments_data } from '../assets/assets';
 import Navbar from '../components/Navbar';
+import Footer from "../components/Footer"
 import Moment from 'moment';
+import Loader from '../components/Loader';
 
 const Blog = () => {
 
@@ -108,14 +110,13 @@ const Blog = () => {
               <img src={assets.facebook_icon} alt="" width={50} />
               <img src={assets.twitter_icon} alt="" width={50} />
               <img src={assets.googleplus_icon} alt="" width={50} />
-
             </div>
         </div>
-
       </div>
+    <Footer />
 
     </div>
-  ) : <div>Loading...</div>
+  ) : <div><Loader /></div>
 }
 
 export default Blog
